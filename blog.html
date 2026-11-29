@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog | Sammy Consult RX</title>
+  <meta name="description" content="Articles on semantic HTML, web accessibility, and clean document structure.">
+</head>
+<body>
+  <header>
+    <h1>Studio Blog</h1>
+    <nav aria-label="Primary Navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="pages/application.html">Client Application</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <article>
+      <h2>Why Plain HTML Is the Foundation of Every Fast Website</h2>
+      <p>Published <time datetime="2026-11-15">November 15, 2026</time></p>
+      <p>Before adding a single line of CSS or JavaScript, a webpage should make complete sense as a structured document. Proper headings, landmarks, and native controls give you <em>built-in accessibility</em> at zero performance cost.</p>
+    </article>
+
+    <article>
+      <h2>Writing Meaningful Link Text</h2>
+      <p>Published <time datetime="2026-11-20">November 20, 2026</time></p>
+      <p>Avoid vague phrases like "click here." Descriptive link text helps screen-reader users and busy readers understand where a link leads before they select it.</p>
+    </article>
+  </main>
+
+  <aside aria-labelledby="resources-heading">
+    <h2 id="resources-heading">Recommended Reading</h2>
+    <ul>
+      <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer">MDN HTML Documentation</a></li>
+      <li><a href="https://validator.w3.org/nu/" target="_blank" rel="noopener noreferrer">W3C Nu HTML Checker</a></li>
+    </ul>
+  </aside>
+
+  <footer>
+    <p>&copy; 2026 Sammy Consult RX. All rights reserved.</p>
+  </footer>
+</body>
+</html>

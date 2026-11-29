@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Client Application | Sammy Consult RX</title>
+  <meta name="description" content="Apply for a web development or accessibility audit project with Sammy Consult RX.">
+</head>
+<body>
+  <header>
+    <h1>Client Project Application</h1>
+    <nav aria-label="Primary Navigation">
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../about.html">About</a></li>
+        <li><a href="../services.html">Services</a></li>
+        <li><a href="../blog.html">Blog</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+        <li><a href="application.html">Client Application</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <p>Complete the form below to tell us about your project. Fields marked with (*) are required.</p>
+
+    <form action="/submit-project-application" method="post">
+      <fieldset>
+        <legend>Contact Details</legend>
+
+        <p>
+          <label for="client-name">Full Name (*):</label><br>
+          <input type="text" id="client-name" name="client_name" required minlength="2" maxlength="80" autocomplete="name">
+        </p>
+
+        <p>
+          <label for="client-email">Email Address (*):</label><br>
+          <input type="email" id="client-email" name="client_email" required autocomplete="email">
+        </p>
+
+        <p>
+          <label for="client-phone">Phone Number (*):</label><br>
+          <input type="tel" id="client-phone" name="client_phone" required minlength="7" maxlength="20" autocomplete="tel">
+        </p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Project Scope</legend>
+
+        <p>
+          <label for="service-package">Preferred Package (*):</label><br>
+          <select id="service-package" name="service_package" required>
+            <option value="">-- Select a package --</option>
+            <option value="starter">Starter Site (Up to 5 pages)</option>
+            <option value="business">Business Growth (Up to 12 pages)</option>
+            <option value="audit">Accessibility Repair</option>
+          </select>
+        </p>
+
+        <fieldset>
+          <legend>Target Launch Timeline (*)</legend>
+          <p>
+            <input type="radio" id="timeline-urgent" name="timeline" value="under-1-month" required>
+            <label for="timeline-urgent">Within 1 month</label>
+          </p>
+          <p>
+            <input type="radio" id="timeline-standard" name="timeline" value="1-to-3-months">
+            <label for="timeline-standard">1 to 3 months</label>
+          </p>
+          <p>
+            <input type="radio" id="timeline-flexible" name="timeline" value="flexible">
+            <label for="timeline-flexible">Flexible</label>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Key Features Needed</legend>
+          <p>
+            <input type="checkbox" id="feat-accessibility" name="features" value="accessibility-audit">
+            <label for="feat-accessibility">WCAG Accessibility Audit</label>
+          </p>
+          <p>
+            <input type="checkbox" id="feat-blog" name="features" value="blog-setup">
+            <label for="feat-blog">Blog / News Section</label>
+          </p>
+          <p>
+            <input type="checkbox" id="feat-forms" name="features" value="custom-forms">
+            <label for="feat-forms">Accessible Application Forms</label>
+          </p>
+        </fieldset>
+
+        <p>
+          <label for="project-summary">Project Summary (*):</label><br>
+          <textarea id="project-summary" name="project_summary" rows="5" cols="50" required minlength="20" maxlength="500"></textarea>
+        </p>
+      </fieldset>
+
+      <p>
+        <input type="checkbox" id="confirm-terms" name="confirm_terms" value="yes" required>
+        <label for="confirm-terms">I confirm that the project details provided above are accurate (*).</label>
+      </p>
+
+      <p>
+        <button type="submit">Submit Application</button>
+      </p>
+    </form>
+  </main>
+
+  <footer>
+    <p><a href="../index.html">Back to Home Page</a> | &copy; 2026 Sammy Consult RX.</p>
+  </footer>
+</body>
+</html>
